@@ -120,7 +120,7 @@
       heading.appendChild(b);
       function show(){var isOpen=set.has(idx);wrapper.hidden=!isOpen;b.textContent=isOpen?'− '+tr('hide'):'+ '+tr('show');b.setAttribute('aria-expanded',String(isOpen));}
       b.onclick=function(){if(set.has(idx))set.delete(idx);else set.add(idx);show();};show();
-      var map={5:'series',6:'parallel',7:'mixed',8:'divider'};
+      var map={5:'parallel',6:'mixed',7:'divider'};
       if(idx===0 && map[id]){
         var diagram=wrapper.querySelector('.diagram');
         if(diagram){
